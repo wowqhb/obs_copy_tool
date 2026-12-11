@@ -1,0 +1,10 @@
+obs:
+  accessKey: ""
+  accessSec: ""
+  endpoint: ""
+  src:
+    bucket: ""
+    root_dir: ""
+  dst:
+    bucket: ""
+    root_dir: ""
