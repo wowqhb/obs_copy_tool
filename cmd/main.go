@@ -11,6 +11,7 @@ import (
 )
 
 func main() {
+	log.Println("========start running========")
 	configFile := flag.String("config", obs_copy_tool.DefaultConfigFile, "config.yaml path")
 	workers := flag.Int("workers", 4, "concurrent copy workers")
 	dryRun := flag.Bool("dry-run", false, "only list objects and print the copy plan")
@@ -52,4 +53,5 @@ func main() {
 	if c.Failed.Load() > 0 {
 		os.Exit(1)
 	}
+	log.Println("========end running========")
 }
