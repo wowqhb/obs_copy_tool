@@ -1,1 +1,2 @@
 cmd/config.yaml
+__debug_bin[0-9a-zA-Z]*
